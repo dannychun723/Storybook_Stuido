@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "book-illustrator": {
+      "source": "jamesrochabrun/skills",
+      "sourceType": "github",
+      "skillPath": "skills/book-illustrator/SKILL.md",
+      "computedHash": "e7d00d6768a3db5330b1b7ab99a8311e44d72b3ec96765465546b425238c9272"
+    },
+    "kids-book-writer": {
+      "source": "jamesrochabrun/skills",
+      "sourceType": "github",
+      "skillPath": "skills/kids-book-writer/SKILL.md",
+      "computedHash": "ac9d38c1353c63fa940fc803dcea88a728f63c0b2d11ed09272d8aca922c734d"
+    }
+  }
+}
